@@ -1,0 +1,4 @@
+1. Đặt một lịch đơn -> 201 {"ok":true}
+2. Hủy một lịch (id=4) -> 200 {"ok":true,"id":4,"status":"cancelled","cancelledIds":[4]}
+3a. Đặt chuỗi lặp 3 tuần -> 201 {"ok":true,"createdCount":3,"seriesId":"963eca74-ebd2-420e-9bca-78ef80851f07","dates":["2030-06-02","2030-06-09","2030-06-16"]}
+3b. Hủy chuỗi lặp (từ id=5) -> 200 {"ok":true,"id":5,"status":"cancelled","cancelledIds":[5,6,7]}
